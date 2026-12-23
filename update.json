@@ -1,7 +1,11 @@
 {
   "kode": 4,
   "versi": "1.3",
-  "catatan": ["Perbaikan stabilisasi", "Hapus latar lebih lancar"],
+  "catatan": [
+    "New Update 1.3",
+    "70 template subtitle kini punya font dan warna sendiri",
+    "Total 94 template subtitle"
+  ],
   "link": "https://GANTI-DENGAN-LINK-UNDUH-APK",
   "wajib": false
 }
